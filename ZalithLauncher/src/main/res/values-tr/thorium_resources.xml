@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="mouse_settings_speed_ingame_name">Mouse hızı (Oyun içi)</string>
+<string name="setting_resolution_stretch_title">Gerdir</string>
+<string name="setting_custom_resolution_apply">Çözünürlüğü uygula</string>
+<string name="setting_custom_resolution_height">Yükseklik</string>
+<string name="setting_custom_resolution_width">Genişlik</string>
+<string name="setting_custom_resolution_resolution">Çözünürlük</string>
+<string name="setting_custom_resolution_title">Özel çözünürlük</string>
+<string name="setting_resolution_stretch_desc">Açık: özel çözünürlük tüm ekranı dolduracak şekilde gerilir. Kapalı: en boy oranı korunur ve kalan yerler siyah şeritle dolar</string>
+<string name="setting_custom_resolution_desc">Çözünürlük ölçekleme yerine oyunun tam çözünürlüğünü (genişlik x yükseklik) ayarla</string>
+<string name="setting_mouse_speed_ingame_desc">Oyun oynarken fiziksel mouse\'un kamera hızı. Menü hızından ayrı. Varsayılan yüzde 100</string>
+<string name="generic_cancel">İptal</string>
+</resources>
