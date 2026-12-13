@@ -1,2 +1,6 @@
-This project is based on <UPSTREAM PROJECT> by <ORIGINAL AUTHORS>, licensed under <UPSTREAM LICENSE>.
+<<<<<<< HEAD
+This project is based on ZalithLauncher by the ZalithLauncher contributors, licensed under GPL-3.0.
+=======
+This project is based on ZalithLauncher by the ZalithLauncher contributors, licensed under GPL-3.0.
+>>>>>>> 01d91ea (Wire up CI, release workflow and repo bot)
 Third-party components keep their own licenses (see assets/licenses/).
