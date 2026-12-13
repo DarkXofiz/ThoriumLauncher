@@ -76,7 +76,7 @@
     <string name="category_pbr" translatable="false">PBR</string>
     <string name="category_reflections">Reflections</string>
     <string name="category_shadows">Shadows</string>
-    <string name="category_configuration_potato">"Potato" Configuration</string>
+    <string name="category_configuration_potato">Potato Configuration</string>
     <string name="category_configuration_low">Low Configuration</string>
     <string name="category_configuration_medium">Medium Configuration</string>
     <string name="category_configuration_high">High Configuration</string>
