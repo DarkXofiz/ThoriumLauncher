@@ -219,4 +219,6 @@
     </attr>
 <attr name="thorium_bg_blob1" format="color">
     </attr>
+    <attr name="glassBase" format="reference|color|string|integer|dimension|boolean|float|fraction" />
+    <attr name="glassKind" format="reference|color|string|integer|dimension|boolean|float|fraction" />
 </resources>
