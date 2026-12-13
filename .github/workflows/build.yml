@@ -23,24 +23,31 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew assembleDebug --stacktrace --no-daemon 2>&1 | tee build.log
+          ./gradlew assembleDebug --no-daemon --console=plain 2>&1 | tee build.log
       - name: Upload APK
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
           path: "**/build/outputs/apk/debug/*.apk"
-      - name: Collect logs
+      - name: Extract errors
         if: failure()
         run: |
           mkdir -p logs
           if [ -f build.log ]; then
-            tail -n 300 build.log > logs/build-tail.log
-            cp build.log logs/build-full.log
+            {
+              echo "=== Kotlin/Java compile errors ==="
+              grep -E '^e: |error:|FAILED$' build.log | head -60
+              echo
+              echo "=== What went wrong ==="
+              sed -n '/What went wrong/,/^\* Try/p' build.log | head -40
+            } > logs/errors.txt
+            tail -n 120 build.log | grep -v '^\sat ' > logs/build-tail.log
+            gzip -c build.log > logs/build-full.log.gz
           else
-            echo "build.log not created (failure before Gradle step)" > logs/note.txt
+            echo "build.log not created" > logs/errors.txt
           fi
-          find . -path '*/build/reports/*' -type f -name '*.html' -exec cp --parents {} logs/ \; 2>/dev/null || true
+          { echo '## Build errors'; echo '```'; cat logs/errors.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload logs as zip
         if: failure()
         uses: actions/upload-artifact@v4
