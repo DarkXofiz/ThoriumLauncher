@@ -2,7 +2,7 @@
 """Depo denetimi ve Gradle log analizi. Kullanım: bot_check.py repo | bot_check.py log <dosya>"""
 import os, re, sys
 
-REQUIRED = ["README.md", "LICENSE", "NOTICE.md", ".gitignore", "gradlew", "settings.gradle", "build.gradle"]
+REQUIRED = ["README.md", "LICENSE", "NOTICE.md", ".gitignore", "gradlew", "settings.gradle.kts", "build.gradle.kts"]
 PATTERNS = [
     (r"Could not resolve ([\w\.\-:]+)", "Bağımlılık çözülemedi: repositories (google/mavenCentral/jitpack) ve sürümü kontrol edin."),
     (r"Unsupported class file major version", "JDK uyumsuz: workflow'daki java-version değerini Gradle/AGP sürümüne göre ayarlayın."),
