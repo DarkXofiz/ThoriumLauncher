@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
     android:background="@android:color/transparent"
-    android:orientation="vertical">
-
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
     <androidx.core.widget.NestedScrollView
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -14,171 +11,157 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:paddingVertical="@dimen/_12sdp">
-
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/constraintLayout3"
+                android:background="@drawable/background_card"
+                android:padding="@dimen/_2sdp"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="@dimen/_12sdp"
-                android:background="@drawable/background_card"
-                android:padding="@dimen/_2sdp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent">
-
+                <ImageView
+                    android:id="@+id/thorium_logo"
+                    android:layout_width="@dimen/_64sdp"
+                    android:layout_height="@dimen/_64sdp"
+                    android:layout_marginTop="@dimen/_12sdp"
+                    android:src="@drawable/thorium_logo"
+                    android:scaleType="fitCenter"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
                 <ImageView
                     android:id="@+id/title"
                     android:layout_width="0dp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_marginTop="@dimen/_16sdp"
-                    android:src="@drawable/app_name_title"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:src="?attr/thorium_title"
                     android:scaleType="centerInside"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    tools:ignore="ContentDescription" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/thorium_logo"/>
                 <TextView
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold"
                     android:id="@+id/dec1"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:layout_marginTop="@dimen/_16sdp"
-                    android:textSize="@dimen/_12ssp"
-                    android:textStyle="bold"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/title" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/title"/>
                 <TextView
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold"
                     android:id="@+id/dec2"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:textSize="@dimen/_12ssp"
-                    android:textStyle="bold"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/dec1" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/dec1"/>
                 <TextView
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold"
                     android:id="@+id/dec3"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:textSize="@dimen/_12ssp"
-                    android:textStyle="bold"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/dec2" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/dec2"/>
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/license_button"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginVertical="@dimen/_8sdp"
-                    android:layout_marginEnd="@dimen/_8sdp"
                     android:text="GPL v3"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_marginVertical="@dimen/_8sdp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/dec3"
-                    tools:ignore="HardcodedText" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/dec3"/>
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/github_button"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:text="Github"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    app:layout_constraintEnd_toStartOf="@id/license_button"
-                    app:layout_constraintTop_toBottomOf="@id/dec3"
-                    tools:ignore="HardcodedText" />
-
+                    app:layout_constraintEnd_toStartOf="@+id/license_button"
+                    app:layout_constraintTop_toBottomOf="@+id/dec3"/>
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/qq_group_button"
+                    android:visibility="gone"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:text="QQ"
-                    android:visibility="gone"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    app:layout_constraintEnd_toStartOf="@id/github_button"
-                    app:layout_constraintTop_toBottomOf="@id/dec3"
-                    tools:ignore="HardcodedText" />
-
+                    app:layout_constraintEnd_toStartOf="@+id/github_button"
+                    app:layout_constraintTop_toBottomOf="@+id/dec3"/>
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/discord_button"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:text="Discord"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    app:layout_constraintEnd_toStartOf="@id/qq_group_button"
-                    app:layout_constraintTop_toBottomOf="@id/dec3"
-                    tools:ignore="HardcodedText" />
-
+                    app:layout_constraintEnd_toStartOf="@+id/qq_group_button"
+                    app:layout_constraintTop_toBottomOf="@+id/dec3"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
-
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:id="@+id/constraintLayout4"
+                android:background="@drawable/background_card"
+                android:padding="@dimen/_2sdp"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_12sdp"
                 android:layout_marginHorizontal="@dimen/_12sdp"
-                android:background="@drawable/background_card"
-                android:padding="@dimen/_2sdp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/constraintLayout3">
-
+                app:layout_constraintTop_toBottomOf="@+id/constraintLayout3">
                 <TextView
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold"
                     android:id="@+id/about_title"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_8sdp"
                     android:layout_marginTop="@dimen/_8sdp"
                     android:text="@string/about_contributors"
-                    android:textSize="@dimen/_14ssp"
-                    android:textStyle="bold"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent" />
-
+                    app:layout_constraintTop_toTopOf="parent"/>
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/about_recycler"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:maxHeight="@dimen/_300sdp"
                     android:layout_marginHorizontal="@dimen/_8sdp"
                     android:paddingVertical="@dimen/_4sdp"
-                    android:maxHeight="@dimen/_300sdp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/about_title" />
-
+                    app:layout_constraintTop_toBottomOf="@+id/about_title"/>
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/sponsor"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="@dimen/_4sdp"
                     android:layout_marginBottom="@dimen/_4sdp"
                     android:text="@string/about_sponsors_list"
+                    android:layout_marginHorizontal="@dimen/_4sdp"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/about_recycler"/>
-
+                    app:layout_constraintTop_toBottomOf="@+id/about_recycler"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
-
         </androidx.constraintlayout.widget.ConstraintLayout>
-
     </androidx.core.widget.NestedScrollView>
-
 </androidx.constraintlayout.widget.ConstraintLayout>

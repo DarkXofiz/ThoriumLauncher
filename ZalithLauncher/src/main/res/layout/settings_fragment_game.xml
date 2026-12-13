@@ -1,361 +1,316 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:ignore="UseSwitchCompatOrMaterialXml">
-
+    android:layout_height="match_parent">
     <androidx.appcompat.widget.LinearLayoutCompat
+        android:orientation="vertical"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="@dimen/_12sdp"
-        android:orientation="vertical"
         android:paddingVertical="@dimen/_12sdp">
-
         <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
             android:id="@+id/version_category"
+            android:background="@drawable/background_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@drawable/background_card"
-            android:orientation="vertical"
             android:paddingHorizontal="@dimen/_2sdp"
             android:paddingVertical="@dimen/_12sdp">
-
             <TextView
+                android:textColor="?attr/thorium_accent"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="@dimen/_12sdp"
                 android:text="@string/setting_category_version"
-                android:textColor="@color/settings_category" />
-
+                android:layout_marginHorizontal="@dimen/_12sdp"/>
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/version_isolation_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/version_isolation_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_version_isolation_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/version_isolation"
-                    android:text="@string/setting_version_isolation_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/version_isolation_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_version_isolation_desc"
                     android:layout_below="@+id/version_isolation_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/version_isolation"
-                    android:text="@string/setting_version_isolation_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/version_isolation"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true" />
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/versionCustomInfo_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/versionCustomInfo_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_version_custom_info_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/versionCustomInfo_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_version_custom_info_desc"
                     android:layout_below="@+id/versionCustomInfo_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_version_custom_info_desc" />
-
+                    android:layout_alignParentEnd="true"/>
                 <com.movtery.zalithlauncher.ui.view.AnimEditText
                     android:id="@+id/versionCustomInfo_edittext"
+                    android:background="@drawable/background_edit_box"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_below="@+id/versionCustomInfo_summary"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:background="@drawable/background_edit_box"
-                    android:paddingHorizontal="@dimen/_8sdp" />
+                    android:layout_below="@+id/versionCustomInfo_summary"
+                    android:paddingHorizontal="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
         </androidx.appcompat.widget.LinearLayoutCompat>
-
         <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
             android:id="@+id/language_category"
+            android:background="@drawable/background_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_12sdp"
-            android:background="@drawable/background_card"
-            android:orientation="vertical"
             android:paddingHorizontal="@dimen/_2sdp"
             android:paddingVertical="@dimen/_12sdp">
-
             <TextView
+                android:textColor="?attr/thorium_accent"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="@dimen/_12sdp"
                 android:text="@string/setting_category_language"
-                android:textColor="@color/settings_category" />
-
+                android:layout_marginHorizontal="@dimen/_12sdp"/>
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/autoSetGameLanguage_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/autoSetGameLanguage_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_set_game_language_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/autoSetGameLanguage"
-                    android:text="@string/setting_set_game_language_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/autoSetGameLanguage_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_set_game_language_desc"
                     android:layout_below="@+id/autoSetGameLanguage_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/autoSetGameLanguage"
-                    android:text="@string/setting_set_game_language_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/autoSetGameLanguage"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
+                    android:checked="true"
                     android:layout_centerVertical="true"
-                    android:checked="true" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameLanguageOverridden_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameLanguageOverridden_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_set_game_language_overridden_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameLanguageOverridden"
-                    android:text="@string/setting_set_game_language_overridden_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/gameLanguageOverridden_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_set_game_language_overridden_desc"
                     android:layout_below="@+id/gameLanguageOverridden_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameLanguageOverridden"
-                    android:text="@string/setting_set_game_language_overridden_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/gameLanguageOverridden"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true" />
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/setGameLanguage_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/setGameLanguage_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_set_game_language_list"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/setGameLanguage_value"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/generic_default"
                     android:layout_below="@+id/setGameLanguage_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/generic_default" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
         </androidx.appcompat.widget.LinearLayoutCompat>
-
         <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
             android:id="@+id/java_category"
+            android:background="@drawable/background_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_12sdp"
-            android:background="@drawable/background_card"
-            android:orientation="vertical"
             android:paddingHorizontal="@dimen/_2sdp"
             android:paddingVertical="@dimen/_12sdp">
-
             <TextView
+                android:textColor="?attr/thorium_accent"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="@dimen/_12sdp"
                 android:text="@string/setting_category_java_tweaks"
-                android:textColor="@color/settings_category" />
-
+                android:layout_marginHorizontal="@dimen/_12sdp"/>
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/install_jre_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/install_jre_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_java_multirt_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/install_jre_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_multirt_desc"
                     android:layout_below="@+id/install_jre_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_java_multirt_desc" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/selectRuntimeMode_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/selectRuntimeMode_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_java_select_runtime_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/selectRuntimeMode_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_select_runtime_desc"
                     android:layout_below="@+id/selectRuntimeMode_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_java_select_runtime_desc" />
-
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/selectRuntimeMode_value"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_select_runtime_ask_me"
                     android:layout_below="@+id/selectRuntimeMode_summary"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_java_select_runtime_ask_me" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/javaArgs_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/javaArgs_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_java_args_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/javaArgs_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_args_desc"
                     android:layout_below="@+id/javaArgs_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_java_args_desc" />
-
+                    android:layout_alignParentEnd="true"/>
                 <com.movtery.zalithlauncher.ui.view.AnimEditText
                     android:id="@+id/javaArgs_edittext"
+                    android:background="@drawable/background_edit_box"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_below="@+id/javaArgs_summary"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:background="@drawable/background_edit_box"
-                    android:paddingHorizontal="@dimen/_8sdp" />
+                    android:layout_below="@+id/javaArgs_summary"
+                    android:paddingHorizontal="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/allocation_layout"
+                android:background="?android:attr/selectableItemBackground"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?android:attr/selectableItemBackground">
-
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/allocation_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
                     android:layout_marginTop="@dimen/_12sdp"
                     android:text="@string/setting_java_memory_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <TextView
                     android:id="@+id/allocation_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_memory_desc"
                     android:layout_below="@+id/allocation_title"
                     android:layout_alignParentStart="true"
                     android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
-                    android:text="@string/setting_java_memory_desc" />
-
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <TextView
                     android:id="@+id/allocation_memory"
                     android:layout_width="0dp"
@@ -363,321 +318,541 @@
                     android:layout_below="@+id/allocation_summary"
                     android:layout_alignParentStart="true"
                     android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp" />
-
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <SeekBar
                     android:id="@+id/allocation"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_alignTop="@+id/allocation_value"
                     android:layout_alignBottom="@+id/allocation_value"
+                    android:layout_toStartOf="@+id/allocation_value"
                     android:layout_alignParentStart="true"
-                    android:layout_toStartOf="@id/allocation_value"
-                    android:min="256" />
-
+                    android:min="256"/>
                 <TextView
                     android:id="@+id/allocation_value"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_below="@+id/allocation_memory"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginVertical="@dimen/_8sdp"
                     android:layout_marginEnd="@dimen/_12sdp"
-                    tools:text="0" />
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginVertical="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/java_sandbox_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/java_sandbox_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_java_sandbox_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/java_sandbox"
-                    android:text="@string/setting_java_sandbox_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/java_sandbox_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_java_sandbox_desc"
                     android:layout_below="@+id/java_sandbox_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/java_sandbox"
-                    android:text="@string/setting_java_sandbox_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/java_sandbox"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true" />
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
         </androidx.appcompat.widget.LinearLayoutCompat>
-
         <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
             android:id="@+id/game_menu_category"
+            android:background="@drawable/background_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_12sdp"
-            android:background="@drawable/background_card"
-            android:orientation="vertical"
             android:paddingHorizontal="@dimen/_2sdp"
             android:paddingVertical="@dimen/_12sdp">
-
             <TextView
+                android:textColor="?attr/thorium_accent"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="@dimen/_12sdp"
                 android:text="@string/setting_category_game_menu"
-                android:textColor="@color/settings_category" />
-
+                android:layout_marginHorizontal="@dimen/_12sdp"/>
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuShowMemory_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuShowMemory_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_game_menu_show_memory_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameMenuShowMemory"
-                    android:text="@string/setting_game_menu_show_memory_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/gameMenuShowMemory_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_show_memory_desc"
                     android:layout_below="@+id/gameMenuShowMemory_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameMenuShowMemory"
-                    android:text="@string/setting_game_menu_show_memory_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/gameMenuShowMemory"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true" />
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuShowFPS_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuShowFPS_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
+                    android:text="@string/setting_game_menu_show_fps_title"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameMenuShowFPS"
-                    android:text="@string/setting_game_menu_show_fps_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"/>
                 <TextView
                     android:id="@+id/gameMenuShowFPS_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_show_fps_desc"
                     android:layout_below="@+id/gameMenuShowFPS_title"
-                    android:layout_alignParentStart="true"
                     android:layout_marginEnd="@dimen/_8sdp"
                     android:layout_toStartOf="@+id/gameMenuShowFPS"
-                    android:text="@string/setting_game_menu_show_fps_desc" />
-
+                    android:layout_alignParentStart="true"/>
                 <Switch
                     android:id="@+id/gameMenuShowFPS"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true" />
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuMemoryText_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuMemoryText_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_game_menu_memory_text_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/gameMenuMemoryText_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_memory_text_desc"
                     android:layout_below="@+id/gameMenuMemoryText_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_game_menu_memory_text_desc" />
-
+                    android:layout_alignParentEnd="true"/>
                 <com.movtery.zalithlauncher.ui.view.AnimEditText
                     android:id="@+id/gameMenuMemoryText"
+                    android:background="@drawable/background_edit_box"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_below="@+id/gameMenuMemoryText_summary"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:background="@drawable/background_edit_box"
-                    android:paddingHorizontal="@dimen/_8sdp" />
+                    android:layout_below="@+id/gameMenuMemoryText_summary"
+                    android:paddingHorizontal="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuLocation_layout"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
                 android:background="?android:attr/selectableItemBackground"
-                android:padding="@dimen/_12sdp">
-
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuLocation_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
                     android:text="@string/setting_game_menu_location_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
                 <TextView
                     android:id="@+id/gameMenuLocation_value"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_location_center"
                     android:layout_below="@+id/gameMenuLocation_title"
                     android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:text="@string/setting_game_menu_location_center" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuInfoRefreshRate_layout"
+                android:background="?android:attr/selectableItemBackground"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?android:attr/selectableItemBackground">
-
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuInfoRefreshRate_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
                     android:layout_marginTop="@dimen/_12sdp"
                     android:text="@string/setting_game_menu_info_refresh_rate_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <TextView
                     android:id="@+id/gameMenuInfoRefreshRate_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_info_refresh_rate_desc"
                     android:layout_below="@+id/gameMenuInfoRefreshRate_title"
                     android:layout_alignParentStart="true"
                     android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
-                    android:text="@string/setting_game_menu_info_refresh_rate_desc" />
-
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <SeekBar
                     android:id="@+id/gameMenuInfoRefreshRate"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:max="5000"
                     android:layout_alignTop="@+id/gameMenuInfoRefreshRate_value"
                     android:layout_alignBottom="@+id/gameMenuInfoRefreshRate_value"
+                    android:layout_toStartOf="@+id/gameMenuInfoRefreshRate_value"
                     android:layout_alignParentStart="true"
-                    android:layout_toStartOf="@id/gameMenuInfoRefreshRate_value"
-                    android:max="5000"
-                    android:min="500" />
-
+                    android:min="500"/>
                 <TextView
                     android:id="@+id/gameMenuInfoRefreshRate_value"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_below="@+id/gameMenuInfoRefreshRate_summary"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginVertical="@dimen/_8sdp"
                     android:layout_marginEnd="@dimen/_12sdp"
-                    tools:text="0" />
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginVertical="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
                 android:id="@+id/gameMenuAlpha_layout"
+                android:background="?android:attr/selectableItemBackground"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?android:attr/selectableItemBackground">
-
+                android:layout_height="wrap_content">
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:id="@+id/gameMenuAlpha_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentStart="true"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
                     android:layout_marginTop="@dimen/_12sdp"
                     android:text="@string/setting_game_menu_alpha_title"
-                    android:textColor="@color/black_or_white" />
-
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <TextView
                     android:id="@+id/gameMenuAlpha_summary"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_game_menu_alpha_desc"
                     android:layout_below="@+id/gameMenuAlpha_title"
                     android:layout_alignParentStart="true"
                     android:layout_alignParentEnd="true"
-                    android:layout_marginHorizontal="@dimen/_12sdp"
-                    android:text="@string/setting_game_menu_alpha_desc" />
-
+                    android:layout_marginHorizontal="@dimen/_12sdp"/>
                 <SeekBar
                     android:id="@+id/gameMenuAlpha"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:max="100"
                     android:layout_alignTop="@+id/gameMenuAlpha_value"
                     android:layout_alignBottom="@+id/gameMenuAlpha_value"
+                    android:layout_toStartOf="@+id/gameMenuAlpha_value"
                     android:layout_alignParentStart="true"
-                    android:layout_toStartOf="@id/gameMenuAlpha_value"
-                    android:max="100"
-                    android:min="20" />
-
+                    android:min="20"/>
                 <TextView
                     android:id="@+id/gameMenuAlpha_value"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_below="@+id/gameMenuAlpha_summary"
-                    android:layout_alignParentEnd="true"
-                    android:layout_marginVertical="@dimen/_8sdp"
                     android:layout_marginEnd="@dimen/_12sdp"
-                    tools:text="0" />
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginVertical="@dimen/_8sdp"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <include
+                android:layout_gravity="center_horizontal"
                 android:id="@+id/game_menu_preview"
-                layout="@layout/view_game_menu_window"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center_horizontal" />
-
+                layout="@layout/view_game_menu_window"/>
         </androidx.appcompat.widget.LinearLayoutCompat>
-
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:orientation="vertical"
+            android:id="@+id/record_category"
+            android:background="@drawable/background_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:paddingHorizontal="@dimen/_2sdp"
+            android:paddingVertical="@dimen/_12sdp">
+            <TextView
+                android:textColor="?attr/thorium_accent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/thorium_rec_category"
+                android:layout_marginHorizontal="@dimen/_12sdp"/>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordButton_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordButton_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_button_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordButton"
+                    android:layout_alignParentStart="true"/>
+                <TextView
+                    android:id="@+id/recordButton_summary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_button_desc"
+                    android:layout_below="@+id/recordButton_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordButton"
+                    android:layout_alignParentStart="true"/>
+                <Switch
+                    android:id="@+id/recordButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordQuality_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordQuality_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_quality_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+                <TextView
+                    android:id="@+id/recordQuality_value"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_quality_1080"
+                    android:layout_below="@+id/recordQuality_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordFps_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordFps_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_fps_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+                <TextView
+                    android:id="@+id/recordFps_value"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_fps_60"
+                    android:layout_below="@+id/recordFps_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordGameAudio_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordGameAudio_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_game_audio_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordGameAudio"
+                    android:layout_alignParentStart="true"/>
+                <TextView
+                    android:id="@+id/recordGameAudio_summary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_game_audio_desc"
+                    android:layout_below="@+id/recordGameAudio_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordGameAudio"
+                    android:layout_alignParentStart="true"/>
+                <Switch
+                    android:id="@+id/recordGameAudio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordMic_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordMic_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_mic_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordMic"
+                    android:layout_alignParentStart="true"/>
+                <TextView
+                    android:id="@+id/recordMic_summary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_mic_desc"
+                    android:layout_below="@+id/recordMic_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordMic"
+                    android:layout_alignParentStart="true"/>
+                <Switch
+                    android:id="@+id/recordMic"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordNoiseSuppression_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordNoiseSuppression_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_noise_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordNoiseSuppression"
+                    android:layout_alignParentStart="true"/>
+                <TextView
+                    android:id="@+id/recordNoiseSuppression_summary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_noise_desc"
+                    android:layout_below="@+id/recordNoiseSuppression_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordNoiseSuppression"
+                    android:layout_alignParentStart="true"/>
+                <Switch
+                    android:id="@+id/recordNoiseSuppression"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordBitrate_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordBitrate_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_bitrate_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+                <TextView
+                    android:id="@+id/recordBitrate_value"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/recordBitrate_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordClipMode_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordClipMode_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_clip_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordClipMode"
+                    android:layout_alignParentStart="true"/>
+                <TextView
+                    android:id="@+id/recordClipMode_summary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_clip_desc"
+                    android:layout_below="@+id/recordClipMode_title"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_toStartOf="@+id/recordClipMode"
+                    android:layout_alignParentStart="true"/>
+                <Switch
+                    android:id="@+id/recordClipMode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:id="@+id/recordClipSeconds_layout"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/recordClipSeconds_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_rec_clip_len_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+                <TextView
+                    android:id="@+id/recordClipSeconds_value"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/recordClipSeconds_title"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+        </androidx.appcompat.widget.LinearLayoutCompat>
     </androidx.appcompat.widget.LinearLayoutCompat>
-
 </ScrollView>

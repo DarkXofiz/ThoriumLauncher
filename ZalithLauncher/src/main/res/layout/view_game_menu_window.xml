@@ -1,42 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/background_game_menu"
     android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:background="@drawable/background_game_menu">
-
+    android:layout_height="wrap_content">
     <ImageView
         android:id="@+id/settings_button"
-        android:layout_width="@dimen/_28sdp"
-        android:layout_height="@dimen/_28sdp"
-        android:layout_alignParentStart="true"
-        android:layout_centerVertical="true"
-        android:src="@drawable/ic_menu_settings"
+        android:padding="@dimen/_3sdp"
         android:clickable="false"
-        tools:ignore="ContentDescription" />
-
+        android:layout_width="@dimen/_24sdp"
+        android:layout_height="@dimen/_24sdp"
+        android:src="@drawable/ic_thorium_quick"
+        android:layout_centerVertical="true"
+        android:layout_alignParentStart="true"/>
     <TextView
+        android:textColor="@android:color/white"
         android:id="@+id/fps_text"
+        android:visibility="gone"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_marginHorizontal="@dimen/_8sdp"
-        android:layout_toEndOf="@id/settings_button"
-        android:visibility="gone"
         android:text="FPS: 114514"
-        android:textColor="@android:color/white"
-        tools:ignore="HardcodedText" />
-
+        android:layout_centerVertical="true"
+        android:layout_toEndOf="@+id/settings_button"
+        android:layout_marginHorizontal="@dimen/_8sdp"/>
     <TextView
+        android:textColor="@android:color/white"
         android:id="@+id/memory_text"
+        android:visibility="gone"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_marginHorizontal="@dimen/_8sdp"
-        android:layout_toEndOf="@id/fps_text"
-        android:visibility="gone"
         android:text="M: 0MB/0MB"
-        android:textColor="@android:color/white"
-        tools:ignore="HardcodedText" />
-
+        android:layout_centerVertical="true"
+        android:layout_toEndOf="@+id/fps_text"
+        android:layout_marginHorizontal="@dimen/_8sdp"/>
 </RelativeLayout>

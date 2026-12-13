@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:context="com.movtery.zalithlauncher.ui.fragment.SettingsFragment">
-
+    android:layout_height="match_parent">
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/settings_viewpager"
         android:layout_width="0dp"
@@ -14,8 +10,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/settings_layout"
-        app:layout_constraintTop_toTopOf="parent" />
-
+        app:layout_constraintTop_toTopOf="parent"/>
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/settings_layout"
         android:layout_width="wrap_content"
@@ -23,185 +18,217 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-
         <View
             android:id="@+id/shadowView"
+            android:background="@drawable/shadow_gradient_left"
             android:layout_width="@dimen/_4sdp"
             android:layout_height="0dp"
-            android:background="@drawable/shadow_gradient_left"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent" />
-
+            app:layout_constraintTop_toTopOf="parent"/>
         <com.angcyo.tablayout.DslTabLayout
             android:id="@+id/settings_tab"
+            android:background="@drawable/thorium_panel_bg"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
-            android:background="@color/menu_overlay"
             app:layout_constraintEnd_toStartOf="@+id/shadowView"
             app:layout_constraintStart_toStartOf="parent"
             app:tab_draw_indicator="true"
-            app:tab_indicator_enable_flow="true"
             app:tab_indicator_drawable="@drawable/selector_bar_vertical"
+            app:tab_indicator_enable_flow="true"
             app:tab_indicator_x_offset="@dimen/_6sdp"
             app:tab_orientation="VERTICAL">
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="@dimen/_8sdp"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent">
-
                 <ImageView
                     android:id="@+id/video_image"
+                    android:background="@android:color/transparent"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_centerVertical="true"
-                    android:layout_marginStart="@dimen/_6sdp"
-                    android:background="@android:color/transparent"
-                    android:contentDescription="@string/setting_category_video"
                     android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/setting_category_video"
                     android:scaleX="0.92"
                     android:scaleY="0.92"
-                    app:srcCompat="@drawable/ic_setting_video" />
-
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_video"/>
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:layout_width="@dimen/_70sdp"
                     android:layout_height="wrap_content"
+                    android:text="@string/setting_category_video"
                     android:layout_centerVertical="true"
                     android:layout_marginStart="@dimen/_8sdp"
-                    android:layout_toEndOf="@+id/video_image"
-                    android:text="@string/setting_category_video"
-                    android:textColor="@color/black_or_white" />
+                    android:layout_toEndOf="@+id/video_image"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="@dimen/_8sdp"
                 app:layout_constraintStart_toStartOf="@+id/video_settings"
                 app:layout_constraintTop_toBottomOf="@+id/video_settings">
-
                 <ImageView
                     android:id="@+id/controls_image"
+                    android:background="@android:color/transparent"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_centerVertical="true"
-                    android:layout_marginStart="@dimen/_6sdp"
-                    android:background="@android:color/transparent"
-                    android:contentDescription="@string/setting_category_control"
                     android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/setting_category_control"
                     android:scaleX="0.92"
                     android:scaleY="0.92"
-                    app:srcCompat="@drawable/ic_menu_custom_controls" />
-
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_menu_custom_controls"/>
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
+                    android:text="@string/setting_category_control"
                     android:layout_centerVertical="true"
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/controls_image"
-                    android:text="@string/setting_category_control"
-                    android:textColor="@color/black_or_white" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="@dimen/_8sdp"
                 app:layout_constraintStart_toStartOf="@+id/controls_settings"
                 app:layout_constraintTop_toBottomOf="@+id/controls_settings">
-
                 <ImageView
                     android:id="@+id/game_image"
+                    android:background="@android:color/transparent"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_centerVertical="true"
-                    android:layout_marginStart="@dimen/_6sdp"
-                    android:background="@android:color/transparent"
-                    android:contentDescription="@string/setting_category_launcher"
                     android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/setting_category_launcher"
                     android:scaleX="0.8"
                     android:scaleY="0.8"
-                    app:srcCompat="@drawable/ic_setting_game" />
-
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_game"/>
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
+                    android:text="@string/setting_category_game"
                     android:layout_centerVertical="true"
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/game_image"
-                    android:text="@string/setting_category_game"
-                    android:textColor="@color/black_or_white" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="@dimen/_8sdp"
                 app:layout_constraintStart_toStartOf="@+id/game_settings"
                 app:layout_constraintTop_toBottomOf="@+id/game_settings">
-
                 <ImageView
                     android:id="@+id/launcher_image"
+                    android:background="@android:color/transparent"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_centerVertical="true"
-                    android:layout_marginStart="@dimen/_6sdp"
-                    android:background="@android:color/transparent"
-                    android:contentDescription="@string/setting_category_launcher"
                     android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/setting_category_launcher"
                     android:scaleX="0.92"
                     android:scaleY="0.92"
-                    app:srcCompat="@drawable/ic_setting_launcher" />
-
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_launcher"/>
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
+                    android:text="@string/setting_category_launcher"
                     android:layout_centerVertical="true"
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/launcher_image"
-                    android:text="@string/setting_category_launcher"
-                    android:textColor="@color/black_or_white" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
             <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="@dimen/_8sdp"
                 app:layout_constraintStart_toStartOf="@+id/launcher_settings"
                 app:layout_constraintTop_toBottomOf="@+id/launcher_settings">
-
                 <ImageView
                     android:id="@+id/experimental_image"
+                    android:background="@android:color/transparent"
                     android:layout_width="@dimen/_28sdp"
                     android:layout_height="@dimen/_28sdp"
-                    android:layout_centerVertical="true"
-                    android:layout_marginStart="@dimen/_6sdp"
-                    android:background="@android:color/transparent"
-                    android:contentDescription="@string/setting_category_experimental"
                     android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/setting_category_experimental"
                     android:scaleX="0.92"
                     android:scaleY="0.92"
-                    app:srcCompat="@drawable/ic_setting_experimental" />
-
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_experimental"/>
                 <TextView
+                    android:textColor="@color/black_or_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_alignParentEnd="true"
+                    android:text="@string/setting_category_experimental"
                     android:layout_centerVertical="true"
                     android:layout_marginStart="@dimen/_8sdp"
                     android:layout_toEndOf="@+id/experimental_image"
-                    android:text="@string/setting_category_experimental"
-                    android:textColor="@color/black_or_white" />
+                    android:layout_alignParentEnd="true"/>
             </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
-
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/mobileglues_image"
+                    android:background="@android:color/transparent"
+                    android:layout_width="@dimen/_28sdp"
+                    android:layout_height="@dimen/_28sdp"
+                    android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/thorium_mg_settings"
+                    android:scaleX="0.92"
+                    android:scaleY="0.92"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_mobileglues"/>
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_mg_settings"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:layout_toEndOf="@+id/mobileglues_image"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
+            <com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout
+                android:padding="@dimen/_8sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/theme_image"
+                    android:background="@android:color/transparent"
+                    android:layout_width="@dimen/_28sdp"
+                    android:layout_height="@dimen/_28sdp"
+                    android:scaleType="fitCenter"
+                    android:layout_centerVertical="true"
+                    android:contentDescription="@string/thorium_theme_settings"
+                    android:scaleX="0.92"
+                    android:scaleY="0.92"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:srcCompat="@drawable/ic_setting_theme"/>
+                <TextView
+                    android:textColor="@color/black_or_white"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thorium_theme_settings"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:layout_toEndOf="@+id/theme_image"
+                    android:layout_alignParentEnd="true"/>
+            </com.movtery.zalithlauncher.ui.layout.AnimRelativeLayout>
         </com.angcyo.tablayout.DslTabLayout>
-
     </androidx.constraintlayout.widget.ConstraintLayout>
-
 </androidx.constraintlayout.widget.ConstraintLayout>

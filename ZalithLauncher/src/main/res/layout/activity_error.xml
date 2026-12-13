@@ -1,45 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/background"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/top_view"
         android:layout_width="match_parent"
         android:layout_height="@dimen/_35sdp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-
         <TextView
+            android:textSize="@dimen/_16ssp"
+            android:textStyle="bold"
+            android:textColor="@color/menu_bar_text"
             android:id="@+id/error_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/menu_bar_text"
-            android:textSize="@dimen/_16ssp"
-            android:textStyle="bold"
-            app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent" />
-
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
     </androidx.constraintlayout.widget.ConstraintLayout>
-
     <TextView
-        android:id="@+id/center_text"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:textSize="@dimen/_32ssp"
         android:textStyle="bold"
         android:textColor="@android:color/holo_red_dark"
+        android:id="@+id/center_text"
         android:visibility="gone"
-        app:layout_constraintTop_toTopOf="parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
-
+        app:layout_constraintTop_toTopOf="parent"/>
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/constraintLayout"
         android:layout_width="0dp"
@@ -49,123 +42,107 @@
         app:layout_constraintHorizontal_weight="7"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/top_view">
-
         <ScrollView
             android:id="@+id/scroll_view"
+            android:background="@drawable/background_card"
+            android:padding="@dimen/_12sdp"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_margin="@dimen/_12sdp"
-            android:padding="@dimen/_12sdp"
-            android:background="@drawable/background_card"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
-
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
-
                 <TextView
-                    android:id="@+id/error_text"
-                    android:text="Error"
                     android:textSize="@dimen/_12ssp"
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/error_text"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/black_or_white"
-                    tools:ignore="HardcodedText"
+                    android:text="Error"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"/>
-
                 <TextView
-                    android:id="@+id/error_tip"
-                    android:text="@string/game_exit_note"
                     android:textSize="@dimen/_12ssp"
+                    android:textColor="@color/black_or_white"
+                    android:id="@+id/error_tip"
+                    android:visibility="gone"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:textColor="@color/black_or_white"
-                    android:visibility="gone"
+                    android:text="@string/game_exit_note"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/error_text"/>
-
+                    app:layout_constraintTop_toBottomOf="@+id/error_text"/>
                 <TextView
-                    android:id="@+id/error_no_screenshot"
-                    android:text="@string/game_exit_no_screenshot"
                     android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold"
+                    android:textColor="#bd0b0b"
+                    android:id="@+id/error_no_screenshot"
+                    android:visibility="gone"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/_8sdp"
-                    android:textColor="#BD0B0B"
-                    android:textStyle="bold"
-                    android:visibility="gone"
+                    android:text="@string/game_exit_no_screenshot"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/error_tip"/>
-
+                    app:layout_constraintTop_toBottomOf="@+id/error_tip"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
         </ScrollView>
-
     </androidx.constraintlayout.widget.ConstraintLayout>
-
     <View
         android:id="@+id/shadowView"
+        android:background="@drawable/shadow_gradient_right"
         android:layout_width="@dimen/_4sdp"
         android:layout_height="0dp"
         android:layout_marginStart="@dimen/_minus4sdp"
-        android:background="@drawable/shadow_gradient_right"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toEndOf="@id/constraintLayout"
+        app:layout_constraintStart_toEndOf="@+id/constraintLayout"
         app:layout_constraintTop_toBottomOf="@+id/top_view"/>
-
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/constraintLayout2"
+        android:background="@drawable/thorium_panel_bg"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:background="@color/menu_overlay"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_weight="3"
         app:layout_constraintStart_toEndOf="@+id/constraintLayout"
         app:layout_constraintTop_toBottomOf="@+id/top_view">
-
         <com.movtery.zalithlauncher.ui.view.AnimButton
             android:id="@+id/share_log"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="@dimen/_8sdp"
             android:text="@string/main_share_logs"
-            app:layout_constraintBottom_toTopOf="@id/error_restart"/>
-
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            app:layout_constraintBottom_toTopOf="@+id/error_restart"/>
         <com.movtery.zalithlauncher.ui.view.AnimButton
             android:id="@+id/error_restart"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="@dimen/_8sdp"
             android:text="@string/generic_restart"
-            app:layout_constraintBottom_toTopOf="@id/error_confirm"/>
-
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            app:layout_constraintBottom_toTopOf="@+id/error_confirm"/>
         <com.movtery.zalithlauncher.ui.view.AnimButton
             android:id="@+id/error_confirm"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="@dimen/_8sdp"
             android:layout_marginBottom="@dimen/_8sdp"
             android:text="@string/generic_confirm"
-            app:layout_constraintBottom_toBottomOf="parent" />
-
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            app:layout_constraintBottom_toBottomOf="parent"/>
     </androidx.constraintlayout.widget.ConstraintLayout>
-
     <View
         android:id="@+id/shadowView2"
+        android:background="@drawable/shadow_gradient_down"
         android:layout_width="0dp"
         android:layout_height="@dimen/_4sdp"
-        android:background="@drawable/shadow_gradient_down"
         app:layout_constraintEnd_toEndOf="@+id/top_view"
         app:layout_constraintStart_toStartOf="@+id/top_view"
-        app:layout_constraintTop_toBottomOf="@+id/top_view" />
-
+        app:layout_constraintTop_toBottomOf="@+id/top_view"/>
 </androidx.constraintlayout.widget.ConstraintLayout>
