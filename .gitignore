@@ -13,3 +13,10 @@ ThoriumLauncher/
 *.keystore
 *.pepk
 keystore.properties
+*.keystore
+*.jks
+*.b64
+build/
+.gradle/
+local.properties
+*.apk
