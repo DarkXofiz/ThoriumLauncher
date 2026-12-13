@@ -183,4 +183,40 @@
 <color name="th_pink_bg_blob2">#66ffb3e2</color>
 <color name="th_pink_bg_blob1">#80ff5cc8</color>
 <color name="th_pink_accent">#e0108f</color>
+<attr name="thorium_top_bar_content" format="color">
+    </attr>
+<attr name="thorium_item_top" format="color">
+    </attr>
+<attr name="thorium_item_bottom" format="color">
+    </attr>
+<attr name="thorium_gloss_end" format="color">
+    </attr>
+<attr name="thorium_gloss" format="color">
+    </attr>
+<attr name="thorium_edit_fill_sel" format="color">
+    </attr>
+<attr name="thorium_edit_fill" format="color">
+    </attr>
+<attr name="thorium_dialog_top" format="color">
+    </attr>
+<attr name="thorium_dialog_bottom" format="color">
+    </attr>
+<attr name="thorium_card_top" format="color">
+    </attr>
+<attr name="thorium_card_bottom" format="color">
+    </attr>
+<attr name="thorium_btn_top" format="color">
+    </attr>
+<attr name="thorium_btn_pressed_top" format="color">
+    </attr>
+<attr name="thorium_btn_pressed_bottom" format="color">
+    </attr>
+<attr name="thorium_btn_bottom" format="color">
+    </attr>
+<attr name="thorium_btn_border" format="color">
+    </attr>
+<attr name="thorium_bg_blob2" format="color">
+    </attr>
+<attr name="thorium_bg_blob1" format="color">
+    </attr>
 </resources>
