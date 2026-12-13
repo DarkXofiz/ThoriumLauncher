@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_ready_to_play">Oynamaya hazır</string>
+    <string name="main_select_version">Bir sürüm seç</string>
+    <string name="main_chip_renderer">Renderer: %s</string>
+    <string name="main_chip_fps">FPS: %s</string>
+    <string name="main_fps_unlimited">Sınırsız (260)</string>
+    <string name="main_chip_controls">Kontroller: %s</string>
+    <string name="main_nav_play">Oyna</string>
+    <string name="main_nav_mods">Modlar</string>
+    <string name="main_nav_resource_pack">Doku Paketi</string>
+    <string name="main_nav_shaders">Shader\'lar</string>
+    <string name="main_nav_installed">Yüklü</string>
+    <string name="main_nav_settings">Ayarlar</string>
+    <string name="main_nav_skins">Skinler</string>
+    <string name="main_mod_engine_title">Mod Motoru</string>
+    <string name="main_mod_engine_subtitle">Fabric, Forge, NeoForge ve OptiFine yükleyicileri</string>
+    <string name="main_mod_stats">Modlar: %1$d etkin • %2$d devre dışı</string>
+    <string name="main_mod_no_version">Sürüm seçilmedi</string>
+    <string name="main_installed_mods">Yüklü Modlar</string>
+    <string name="main_browse_mods">Mod Ara</string>
+    <string name="main_install_loader">Yükleyici Kur</string>
+    <string name="main_changelog_title">Değişiklikler • %s</string>
+    <string name="main_changelog_body">• Mod, doku paketi ve shader\'lara hızlı erişim sağlayan yeni ana menü\n• Sınırsız değerine kadar FPS sınırı seçici\n• Renderer ve kontrol kısayolları</string>
+</resources>

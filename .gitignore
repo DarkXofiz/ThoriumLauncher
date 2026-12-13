@@ -9,3 +9,7 @@ local.properties
 /ZalithLauncher/src/main/assets/components/lwjgl3/
 /ZalithLauncher/release/
 ThoriumLauncher/
+*.jks
+*.keystore
+*.pepk
+keystore.properties
