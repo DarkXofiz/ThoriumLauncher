@@ -1,0 +1,28 @@
+name: Repo Bot
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit repo (missing files, wrapper, TODO/FIXME)
+        run: bash .github/scripts/audit.sh | tee audit.txt
+      - name: Propose safe fixes on a separate branch
+        if: github.event_name != 'pull_request'
+        run: bash .github/scripts/fix.sh
+      - name: Open Pull Request (never pushes to main)
+        if: github.event_name != 'pull_request'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: bot/auto-fixes
+          title: "bot: suggested repo fixes"
+          body-path: audit.txt
+          commit-message: "bot: add missing project files"
