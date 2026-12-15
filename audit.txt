@@ -1,0 +1,10 @@
+## Bot audit report
+- OK: README.md
+- OK: LICENSE
+- OK: .gitignore
+- OK: gradlew
+- MISSING: settings.gradle
+- OK: gradle/wrapper/gradle-wrapper.properties
+
+### TODO/FIXME count
+26
